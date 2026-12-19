@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { Cormorant_Garamond, Jost } from "next/font/google";
 import "./globals.css";
+import { Preloader } from "@/components/Preloader";
 
 const cormorant = Cormorant_Garamond({
   variable: "--font-display",
@@ -27,6 +28,7 @@ export default function RootLayout({
   return (
     <html lang="en">
       <body className={`${cormorant.variable} ${jost.variable} antialiased bg-cream text-ink`}>
+        <Preloader />
         {children}
       </body>
     </html>

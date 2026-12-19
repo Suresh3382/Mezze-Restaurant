@@ -53,3 +53,88 @@ body {
     transition-duration: 0.01ms !important;
   }
 }
+
+
+/* MEZZE PRELOADER */
+
+.preloader {
+  position: fixed;
+  inset: 0;
+  z-index: 99999;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #f5f0e8;
+  opacity: 1;
+  visibility: visible;
+  transition: opacity 0.7s ease, visibility 0.7s ease;
+}
+
+.preloader-hidden {
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+}
+
+.preloader-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.preloader-brand {
+  font-family: var(--font-display), serif;
+  font-size: clamp(3.5rem, 10vw, 6rem);
+  font-weight: 400;
+  letter-spacing: 0.22em;
+  color: #34372b;
+  margin-right: -0.22em;
+}
+
+.preloader-subtitle {
+  margin-top: 8px;
+  font-family: var(--font-body), sans-serif;
+  font-size: 11px;
+  letter-spacing: 0.18em;
+  color: #9a8054;
+}
+
+.preloader-track {
+  width: 150px;
+  height: 1px;
+  background: #ded5c5;
+  margin-top: 36px;
+  overflow: hidden;
+}
+
+.preloader-progress {
+  width: 100%;
+  height: 100%;
+  background: #a58a5c;
+  transform: scaleX(0);
+  transform-origin: left;
+  animation: mezze-loading 1.5s ease-in-out forwards;
+}
+
+.preloader-caption {
+  margin-top: 15px;
+  font-family: var(--font-body), sans-serif;
+  font-size: 9px;
+  letter-spacing: 0.2em;
+  color: #8b867a;
+}
+
+@keyframes mezze-loading {
+  to {
+    transform: scaleX(1);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .preloader,
+  .preloader-progress {
+    animation: none;
+    transition: none;
+  }
+}
