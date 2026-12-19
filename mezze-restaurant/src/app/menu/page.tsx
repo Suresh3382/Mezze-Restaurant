@@ -326,7 +326,7 @@ export default function MenuPage() {
           <Reveal x={30} y={0} delay={0.1}>
             <div className="relative h-[520px] overflow-hidden md:h-full">
               <Image
-                src="https://images.unsplash.com/photo-1748540459503-19efc015143b?auto=format&fit=crop&w=1800&q=85"
+                src="/images/photo-1748540459503-19efc015143b.avif"
                 alt="Mediterranean dishes served across a table"
                 fill
                 priority

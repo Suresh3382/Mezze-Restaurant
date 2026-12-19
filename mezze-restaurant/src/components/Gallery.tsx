@@ -7,10 +7,10 @@ import { X } from "lucide-react";
 import { Reveal, RevealGroup, RevealItem } from "./Reveal";
 
 const PHOTOS = [
-  "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?q=80&w=1200&auto=format&fit=crop",
-  "https://images.unsplash.com/photo-1544025162-d76694265947?q=80&w=1200&auto=format&fit=crop",
-  "https://images.unsplash.com/photo-1552566626-52f8b828add9?q=80&w=1200&auto=format&fit=crop",
-  "https://images.unsplash.com/photo-1551024506-0bccd828d307?q=80&w=1200&auto=format&fit=crop",
+  "/images/photo-1414235077428-338989a2e8c0.avif",
+  "/images/photo-1544025162-d76694265947.avif",
+  "/images/photo-1552566626-52f8b828add9.avif",
+  "/images/photo-1551024506-0bccd828d307.avif",
 ];
 
 function CornerBrackets() {

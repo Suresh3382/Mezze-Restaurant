@@ -32,7 +32,7 @@ export function Story() {
         <Reveal x={40} y={0} delay={0.1}>
           <div className="group relative h-[340px] overflow-hidden rounded-sm md:h-[420px]">
             <Image
-              src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?q=80&w=1600&auto=format&fit=crop"
+              src="/images/photo-1517248135467-4c7edcad34c4.avif"
               alt="Warm Mediterranean-style restaurant interior"
               fill
               sizes="(min-width: 768px) 50vw, 100vw"

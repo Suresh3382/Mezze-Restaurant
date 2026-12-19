@@ -9,31 +9,31 @@ const DISHES = [
     name: "Hummus",
     note: "Chickpeas, tahini, olive oil",
     price: "₹450",
-    img: "https://images.unsplash.com/photo-1577805947697-89e18249d767?q=80&w=800&auto=format&fit=crop",
+    img: "/images/photo-1577805947697-89e18249d767.avif",
   },
   {
     name: "Falafel",
     note: "Crispy chickpea fritters",
     price: "₹500",
-    img: "https://images.unsplash.com/photo-1615478503562-ec2d8aa0e24e?q=80&w=800&auto=format&fit=crop",
+    img: "/images/photo-1615478503562-ec2d8aa0e24e.avif",
   },
   {
     name: "Roasted Red Pepper Dip",
     note: "Smoky, fresh, bold",
     price: "₹450",
-    img: "https://images.unsplash.com/photo-1600335895229-6e75511892c8?q=80&w=800&auto=format&fit=crop",
+    img: "/images/photo-1600335895229-6e75511892c8.avif",
   },
   {
     name: "Stuffed Grape Leaves",
     note: "Rice, herbs, lemon",
     price: "₹550",
-    img: "https://images.unsplash.com/photo-1544025162-d76694265947?q=80&w=800&auto=format&fit=crop",
+    img: "/images/photo-1544025162-d76694265947.avif",
   },
   {
     name: "Mixed Grill",
     note: "Kebabs, vegetables, herbs",
     price: "₹950",
-    img: "https://images.unsplash.com/photo-1529193591184-b1d58069ecdd?q=80&w=800&auto=format&fit=crop",
+    img: "/images/photo-1529193591184-b1d58069ecdd.avif",
   },
 ];
 

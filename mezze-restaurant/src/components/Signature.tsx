@@ -11,7 +11,7 @@ const FAVOURITES = [
     hoverNote:
       "Silky hummus finished with fragrant herbs and our finest olive oil.",
     price: "₹650",
-    img: "https://images.unsplash.com/photo-1577805947697-89e18249d767?q=80&w=900&auto=format&fit=crop",
+    img: "/images/photo-1577805947697-89e18249d767.avif",
   },
   {
     name: "Lamb Kofta",
@@ -19,7 +19,7 @@ const FAVOURITES = [
     hoverNote:
       "Hand-shaped lamb kofta grilled over flame for a deep smoky finish.",
     price: "₹850",
-    img: "https://images.unsplash.com/photo-1529042410759-befb1204b468?q=80&w=900&auto=format&fit=crop",
+    img: "/images/photo-1529042410759-befb1204b468.avif",
   },
   {
     name: "Falafel Plate",
@@ -27,7 +27,7 @@ const FAVOURITES = [
     hoverNote:
       "Golden falafel served warm with garden herbs and creamy tahini.",
     price: "₹700",
-    img: "https://images.unsplash.com/photo-1585032226651-759b368d7246?q=80&w=900&auto=format&fit=crop",
+    img: "/images/photo-1585032226651-759b368d7246.avif",
   },
   {
     name: "Grilled Prawns",
@@ -35,7 +35,7 @@ const FAVOURITES = [
     hoverNote:
       "Fire-grilled prawns brightened with lemon, garlic and a touch of chilli.",
     price: "₹950",
-    img: "https://images.unsplash.com/photo-1559339352-11d035aa65de?q=80&w=900&auto=format&fit=crop",
+    img: "/images/images.jpg",
   },
 ];
 

@@ -27,7 +27,7 @@ export function ExperienceBanner() {
         style={{ y: bgY, scale: 1.2 }}
       >
         <Image
-          src="https://images.unsplash.com/photo-1748540459503-19efc015143b?auto=format&fit=crop&w=2400&q=85"
+          src="/images/pixzolo-photography-3tL4vtrFqTQ-unsplash.jpg"
           alt="Shared Mediterranean plate on a wooden table"
           fill
           className="object-cover object-center"

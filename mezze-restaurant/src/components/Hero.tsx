@@ -88,7 +88,7 @@ export function Hero() {
         }}
       >
         <Image
-          src="https://images.unsplash.com/photo-1544148103-0773bf10d330?q=80&w=2400&auto=format&fit=crop"
+          src="/images/photo-1544148103-0773bf10d330.avif"
           alt="Mediterranean spread of hummus, olives and fresh bread"
           fill
           priority
