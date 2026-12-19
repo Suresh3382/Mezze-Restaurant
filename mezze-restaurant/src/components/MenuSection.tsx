@@ -145,6 +145,7 @@ export function MenuSection() {
                       src={dish.img}
                       alt={dish.name}
                       fill
+                      sizes="(max-width: 767px) 112px, 144px"
                       className="object-cover transition-transform duration-700 ease-out group-hover:scale-105"
                     />
                   </div>

@@ -98,6 +98,7 @@ export function Signature() {
                       src={dish.img}
                       alt={dish.name}
                       fill
+                      sizes="(max-width: 767px) 50vw, 25vw"
                       className="object-cover"
                     />
                   </motion.div>

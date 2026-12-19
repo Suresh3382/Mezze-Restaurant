@@ -92,6 +92,7 @@ export function Hero() {
           alt="Mediterranean spread of hummus, olives and fresh bread"
           fill
           priority
+          sizes="100vw"
           className="object-cover object-center"
         />
       </motion.div>

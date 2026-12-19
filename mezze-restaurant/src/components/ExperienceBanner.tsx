@@ -27,9 +27,10 @@ export function ExperienceBanner() {
         style={{ y: bgY, scale: 1.2 }}
       >
         <Image
-          src="/images/pixzolo-photography-3tL4vtrFqTQ-unsplash.jpg"
+          src="/images/pixzolo-photography-3tL4vtrFqTQ-unsplash.avif"
           alt="Shared Mediterranean plate on a wooden table"
           fill
+          sizes="100vw"
           className="object-cover object-center"
         />
       </motion.div>

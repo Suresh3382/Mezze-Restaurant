@@ -127,6 +127,7 @@ export function Gallery() {
                     src={src}
                     alt={`Mezze gallery photo ${i + 1}`}
                     fill
+                    sizes="(max-width: 767px) 50vw, (max-width: 1280px) 25vw, 304px"
                     className="object-cover"
                   />
                 </motion.div>
@@ -298,8 +299,8 @@ export function Gallery() {
                 src={PHOTOS[active]}
                 alt="Mezze gallery photo enlarged"
                 fill
+                sizes="(max-width: 768px) 90vw, 768px"
                 className="object-contain"
-                priority
               />
             </motion.div>
 

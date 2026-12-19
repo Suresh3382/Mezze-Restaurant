@@ -6,8 +6,19 @@ export const Preloader = () => {
   const [visible, setVisible] = useState(true);
 
   useEffect(() => {
-    const timer = setTimeout(() => setLoading(false), 1600);
-    return () => clearTimeout(timer);
+    const finishLoading = () => setLoading(false);
+    const fallback = window.setTimeout(finishLoading, 1600);
+
+    if (document.readyState === "complete") {
+      finishLoading();
+    } else {
+      window.addEventListener("load", finishLoading, { once: true });
+    }
+
+    return () => {
+      window.clearTimeout(fallback);
+      window.removeEventListener("load", finishLoading);
+    };
   }, []);
 
   useEffect(() => {
